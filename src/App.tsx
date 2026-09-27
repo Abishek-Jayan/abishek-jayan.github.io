@@ -4,6 +4,7 @@ import Education from './Education'
 import './App.css'
 import CoreSkills from './CoreSkills'
 import Footer from './Footer'
+import Experience from './Experience'
 
 function App() {
   return (

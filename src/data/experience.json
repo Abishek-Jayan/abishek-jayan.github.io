@@ -1,0 +1,38 @@
+[
+  {
+    "company": "Iowa State University",
+    "title": "Research Assistant",
+    "duration": "June 2026 - Present",
+    "location": "Ames, Iowa",
+    "point1": "Building a Rust port of my Master's Thesis, a server-side VR rendering system that offloads rendering to a backend server and streams interactive VR to lightweight clients over WebRTC and WebXR, cutting end-to-end latency by 70%.",
+    "point2": "Enabling real-time visualization of large volumetric datasets on any WebXR device without high-end VR hardware.",
+    "point3": "Targeting further gains in rendering efficiency, latency, and concurrent-session scalability."
+  },
+  {
+    "company": "Chronos",
+    "title": "Software Engineer (Contract)",
+    "duration": "September 2026",
+    "location": "Remote",
+    "point1": "Diagnosed and fixed a status-reconciliation bug that falsely marked connected Instagram accounts as disconnected, unblocking AI-generated DM campaigns ahead of the early-adopter rollout.",
+    "point2": "Built an end-to-end Reddit outreach bot in Python with a React dashboard.",
+    "point3": "Used Gemini and Zernio for topic-based post and comment targeting, increasing outreach throughput 10x over manual posting."
+  },
+  {
+    "company": "Assembli",
+    "title": "Software Engineering Intern",
+    "duration": "June 2025 - August 2025",
+    "location": "Omaha, Nebraska (Remote)",
+    "point1": "Integrated a multi-agent AI system with RAG capabilities using Vertex AI and hosted on Google Cloud Run to validate construction blueprints against building codes stored in Cloud Storage, increasing blueprint accuracy and user satisfaction by 80%.",
+    "point2": "Integrated a modular AI Agent with interchangeable LLMs (Gemini, ChatGPT, Claude) to autonomously execute CRUD operations on construction proposal databases via natural language commands.",
+    "point3": "Modeled the AI agent to deliver up to 50% increased engagement based on A/B tests."
+  },
+  {
+    "company": "QBurst Technologies",
+    "title": "Software Engineer",
+    "duration": "August 2021 - June 2024",
+    "location": "Trivandrum, India",
+    "point1": "Owned database design, backend API development, and frontend implementation for a QBurst Internal Social Media Platform that acquired over 1,500 employee accounts within six months.",
+    "point2": "Designed a PostgreSQL database and engineered Django APIs, reducing API response time by 20%, and developed a full-stack hashtag feature with Redis-backed notifications.",
+    "point3": "Developed React frontend features and deployed the codebase on AWS EC2 using Docker, reducing user complaints by 20%; also built a WebRTC and YouTube API screen-capture feature for a Fortune 500 B2B trading platform that increased trades by 20%."
+  }
+]
